@@ -1,6 +1,6 @@
 <a id="twilight-vpn-review"></a>
 
-# 暮光网络(TwiLight)VPN官网注册地址｜套餐价格｜测速
+# 暮光网络机场（TwiLight）VPN评测：官网入口、通用订阅与不限时流量包
 
 ![暮光网络(TwiLight)](https://i.eoht.net/airport/twilight_logo.webp)
 
@@ -13,7 +13,7 @@
 >
 > - **入门方案**：基础版 ¥20/月、120GB/月；年付轻量版 ¥109/年、70GB/月，需一次支付全年费用。
 > - **服务方式**：VLESS、Shadowsocks 与通用订阅；不限时包从一次性 ¥219/150GB 起，固定总流量用完即止，不按周期重置。
-> - **优惠与退款**：`mm88` 新用户 8 折，适用套餐与实付金额以结算页为准；服务商称支持退款，具体条件应在购买前确认。
+> - **优惠与退款**：新人用 `mm88` 享 8 折，适用年付套餐在年付标价上再打 8 折。服务商称支持退款，具体条件需在购买前确认。
 >
 
 暮光网络（TwiLight，又称暮光加速）主打**专线出口与通用订阅**，支持 **VLESS、Shadowsocks**。基础版从 **¥20/月、120GB/月**起；年付轻量版为 **¥109/年、70GB/月**，折合约 **¥9.08/月**。另有 **¥219/150GB、¥529/400GB、¥959/800GB** 三档一次性不限时流量包。
@@ -37,7 +37,7 @@
 - **协议与线路**：支持 **VLESS、Shadowsocks**；套餐描述采用 **BGP 智能路由与专线出口**，资料未明确具体专线入口类型。
 - **节点地区**：覆盖**香港、台湾、日本、新加坡、美国**。服务商资料标注香港 20 个，其余四个地区各 10 个，实际数量可能随维护调整。
 - **流媒体与 AI**：服务商宣称支持 **Netflix、Hulu、HBO、Disney+、DAZN、ChatGPT、Claude** 等平台，并主打晚高峰 4K / 8K 播放体验；所提供的测速图不能单独证明解锁能力或持续播放表现。
-- **通用订阅与设备**：支持通用订阅；基础版至至尊版的套餐说明支持多设备使用，基础版和旗舰版明确标注不限设备数量。具体订阅格式与并发规则以面板及所选套餐为准。
+- **通用订阅与设备**：支持 VLESS 和 Shadowsocks 通用订阅，可[按设备查看客户端下载与订阅导入教程](https://eoht.net/serve/antiwall/summary)。基础版至至尊版支持多设备，基础版和旗舰版标注不限设备，具体并发规则见对应套餐。
 - **客服与退款**：服务商称提供 **24 小时在线客服、线路问题 1 小时内处理与退款支持**，资料未给出服务等级协议、退款窗口或已用流量扣费规则；这些是服务商承诺，不代表无条件退款。
 
 <a id="twilight-vpn-plans"></a>
@@ -48,7 +48,7 @@
 > **新人优惠与套餐价格说明**
 >
 > - **新人 8 折优惠码**：`mm88`
-> - **适用条件**：限新用户，结算时输入优惠码；适用套餐与折后价格以结算页为准。
+> - **适用条件**：限新用户，结算时输入 `mm88`。购买适用的年付套餐时，在表列年价上再享 8 折。
 > - 月付、季付、半年付与年付均为对应付款周期的总额；周期套餐的流量为每月额度。
 > - 年付轻量版需一次支付 ¥109，折合约 ¥9.08/月；截图标注月流量 70GB，不是全年共用 70GB。
 > - “—”表示提供的套餐截图未展示该付款周期。不限时流量包单独列出，流量为一次性总额度。
@@ -125,7 +125,7 @@
 
 ### 支持哪些客户端？
 
-暮光网络支持 **VLESS、Shadowsocks 与通用订阅**。使用第三方客户端时，需匹配面板生成的订阅格式与所用协议；安装与导入可参考[客户端教程汇总](https://eoht.net/serve/antiwall/summary)、[Clash Verge Rev](https://eoht.net/serve/antiwall/clash-verge-rev)、[Shadowrocket](https://eoht.net/serve/antiwall/shadowrocket)和 [v2rayN](https://eoht.net/serve/antiwall/v2rayn)。
+暮光网络支持 **VLESS、Shadowsocks 与通用订阅**。使用第三方客户端时，需匹配面板生成的订阅格式与所用协议；安装与导入可参考[Clash Verge Rev](https://eoht.net/serve/antiwall/clash-verge-rev)、[Shadowrocket](https://eoht.net/serve/antiwall/shadowrocket)和 [v2rayN](https://eoht.net/serve/antiwall/v2rayn)。
 
 <a id="twilight-support-and-refunds"></a>
 
